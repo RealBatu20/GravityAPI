@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.npz
+
+.local/
+libminecraftpe.so
+libpreloader.so
+*.apk
+*.apks

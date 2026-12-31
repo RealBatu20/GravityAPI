@@ -1,0 +1,12 @@
+{
+  "type": "preload-native",
+  "name": "MoonZone",
+  "author": "TheRealBatu",
+  "version": "1.0.0",
+  "entry": "libMoonZone.so",
+  "icon": "icon.png",
+  "minecraft_versions": [
+    "1.26.*",
+    "1.26.7*"
+  ]
+}

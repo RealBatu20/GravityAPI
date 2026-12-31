@@ -1,0 +1,12 @@
+{
+  "type": "preload-native",
+  "name": "OwnHook",
+  "author": "TheRealBatu",
+  "version": "1.0.0",
+  "entry": "libOwnHook.so",
+  "icon": "icon.png",
+  "minecraft_versions": [
+    "1.26.*",
+    "1.26.7*"
+  ]
+}

@@ -1,0 +1,600 @@
+{
+ "build_id": "fe42af0577971740c92ff18cd32978ef4287d824",
+ "sha256": "7ae9279191234d091f3c987ecb08014c45ee220e2bd735f3a63bae28c0e8d329",
+ "functions": [
+  {
+   "name": "LocalTick",
+   "address": "0xa4f8d0c",
+   "use": "hook",
+   "matches": [
+    "0xa4f8d0c"
+   ],
+   "bytes": 56,
+   "wildcards": 22,
+   "ok": true
+  },
+  {
+   "name": "ServerTick",
+   "address": "0xed02078",
+   "use": "hook",
+   "matches": [
+    "0xed02078"
+   ],
+   "bytes": 60,
+   "wildcards": 29,
+   "ok": true
+  },
+  {
+   "name": "InputTick",
+   "address": "0x8f5a964",
+   "use": "hook",
+   "matches": [
+    "0x8f5a964"
+   ],
+   "bytes": 64,
+   "wildcards": 28,
+   "ok": true
+  },
+  {
+   "name": "PostMove",
+   "address": "0xb68a1e0",
+   "use": "hook",
+   "matches": [
+    "0xb68a1e0"
+   ],
+   "bytes": 56,
+   "wildcards": 27,
+   "ok": true
+  },
+  {
+   "name": "PostMoveSingle",
+   "address": "0xb68a5c0",
+   "use": "hook",
+   "matches": [
+    "0xb68a5c0"
+   ],
+   "bytes": 48,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "MoveCheck",
+   "address": "0xb61f168",
+   "use": "hook",
+   "matches": [
+    "0xb61f168"
+   ],
+   "bytes": 48,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "ViewVector",
+   "address": "0xf5911e4",
+   "use": "hook",
+   "matches": [
+    "0xf5911e4"
+   ],
+   "bytes": 32,
+   "wildcards": 12,
+   "ok": true
+  },
+  {
+   "name": "EyePlace",
+   "address": "0xc50bc9c",
+   "use": "hook",
+   "matches": [
+    "0xc50bc9c"
+   ],
+   "bytes": 28,
+   "wildcards": 11,
+   "ok": true
+  },
+  {
+   "name": "Frame",
+   "address": "0x92ab22c",
+   "use": "hook",
+   "matches": [
+    "0x92ab22c"
+   ],
+   "bytes": 48,
+   "wildcards": 22,
+   "ok": true
+  },
+  {
+   "name": "CameraSetup",
+   "address": "0xad9a6c8",
+   "use": "hook",
+   "matches": [
+    "0xad9a6c8"
+   ],
+   "bytes": 56,
+   "wildcards": 24,
+   "ok": true
+  },
+  {
+   "name": "BatchTake",
+   "address": "0xa0b6e90",
+   "use": "hook",
+   "matches": [
+    "0xa0b6e90"
+   ],
+   "bytes": 40,
+   "wildcards": 23,
+   "ok": true
+  },
+  {
+   "name": "InView",
+   "address": "0xa11a6b8",
+   "use": "hook",
+   "matches": [
+    "0xa11a6b8"
+   ],
+   "bytes": 32,
+   "wildcards": 9,
+   "ok": true
+  },
+  {
+   "name": "ActorRender",
+   "address": "0xa0ff230",
+   "use": "hook",
+   "matches": [
+    "0xa0ff230"
+   ],
+   "bytes": 48,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "NameTag",
+   "address": "0xa101278",
+   "use": "hook",
+   "matches": [
+    "0xa101278"
+   ],
+   "bytes": 56,
+   "wildcards": 26,
+   "ok": true
+  },
+  {
+   "name": "Hurt",
+   "address": "0xf598b34",
+   "use": "hook",
+   "matches": [
+    "0xf598b34"
+   ],
+   "bytes": 40,
+   "wildcards": 16,
+   "ok": true
+  },
+  {
+   "name": "Command",
+   "address": "0xec5c70c",
+   "use": "hook",
+   "matches": [
+    "0xec5c70c"
+   ],
+   "bytes": 40,
+   "wildcards": 16,
+   "ok": true
+  },
+  {
+   "name": "SpawnItem",
+   "address": "0x10460f74",
+   "use": "hook",
+   "matches": [
+    "0x10460f74"
+   ],
+   "bytes": 48,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "Explosion",
+   "address": "0xfc879f8",
+   "use": "hook",
+   "matches": [
+    "0xfc879f8"
+   ],
+   "bytes": 32,
+   "wildcards": 15,
+   "ok": true
+  },
+  {
+   "name": "PickRange",
+   "address": "0xf9c620c",
+   "use": "hook",
+   "matches": [
+    "0xf9c620c"
+   ],
+   "bytes": 24,
+   "wildcards": 10,
+   "ok": true
+  },
+  {
+   "name": "DigProgress",
+   "address": "0xfc2d1e4",
+   "use": "hook",
+   "matches": [
+    "0xfc2d1e4"
+   ],
+   "bytes": 40,
+   "wildcards": 17,
+   "ok": true
+  },
+  {
+   "name": "NoHurt",
+   "address": "0xf3929a8",
+   "use": "call",
+   "matches": [
+    "0xf3929a8"
+   ],
+   "bytes": 32,
+   "wildcards": 12,
+   "ok": true
+  },
+  {
+   "name": "SetPlace",
+   "address": "0xf590224",
+   "use": "call",
+   "matches": [
+    "0xf590224"
+   ],
+   "bytes": 48,
+   "wildcards": 17,
+   "ok": true
+  },
+  {
+   "name": "SetSpeed",
+   "address": "0xf599160",
+   "use": "call",
+   "matches": [
+    "0xf599160"
+   ],
+   "bytes": 40,
+   "wildcards": 23,
+   "ok": true
+  },
+  {
+   "name": "GetScale",
+   "address": "0x1171aefc",
+   "use": "call",
+   "matches": [
+    "0x1171aefc"
+   ],
+   "bytes": 24,
+   "wildcards": 4,
+   "ok": true
+  },
+  {
+   "name": "SetScale",
+   "address": "0x1171afc4",
+   "use": "call",
+   "matches": [
+    "0x1171afc4"
+   ],
+   "bytes": 40,
+   "wildcards": 16,
+   "ok": true
+  },
+  {
+   "name": "SetSize",
+   "address": "0xf591d68",
+   "use": "call",
+   "matches": [
+    "0xf591d68"
+   ],
+   "bytes": 40,
+   "wildcards": 19,
+   "ok": true
+  },
+  {
+   "name": "StatusFlag",
+   "address": "0xf58efdc",
+   "use": "call",
+   "matches": [
+    "0xf58efdc"
+   ],
+   "bytes": 32,
+   "wildcards": 11,
+   "ok": true
+  },
+  {
+   "name": "NameText",
+   "address": "0xf2efc40",
+   "use": "call",
+   "matches": [
+    "0xf2efc40"
+   ],
+   "bytes": 32,
+   "wildcards": 17,
+   "ok": true
+  },
+  {
+   "name": "SourceOf",
+   "address": "0xf585cfc",
+   "use": "call",
+   "matches": [
+    "0xf585cfc"
+   ],
+   "bytes": 128,
+   "wildcards": 55,
+   "ok": true
+  },
+  {
+   "name": "IsFlying",
+   "address": "0xfc268ec",
+   "use": "call",
+   "matches": [
+    "0xfc268ec"
+   ],
+   "bytes": 200,
+   "wildcards": 60,
+   "ok": true
+  },
+  {
+   "name": "IsSpectator",
+   "address": "0xf5a8b04",
+   "use": "call",
+   "matches": [
+    "0xf5a8b04"
+   ],
+   "bytes": 120,
+   "wildcards": 41,
+   "ok": true
+  },
+  {
+   "name": "EffectList",
+   "address": "0xf5afdcc",
+   "use": "call",
+   "matches": [
+    "0xf5afdcc"
+   ],
+   "bytes": 216,
+   "wildcards": 70,
+   "ok": true
+  },
+  {
+   "name": "Vehicle",
+   "address": "0xf58c6ac",
+   "use": "call",
+   "matches": [
+    "0xf58c6ac"
+   ],
+   "bytes": 24,
+   "wildcards": 9,
+   "ok": true
+  },
+  {
+   "name": "ActorType",
+   "address": "0xf58b9c8",
+   "use": "call",
+   "matches": [
+    "0xf58b9c8"
+   ],
+   "bytes": 192,
+   "wildcards": 60,
+   "ok": true
+  },
+  {
+   "name": "ActorInfo",
+   "address": "0xf58b5f8",
+   "use": "call",
+   "matches": [
+    "0xf58b5f8"
+   ],
+   "bytes": 24,
+   "wildcards": 9,
+   "ok": true
+  },
+  {
+   "name": "InterpPlace",
+   "address": "0xf590780",
+   "use": "call",
+   "matches": [
+    "0xf590780"
+   ],
+   "bytes": 40,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "WorldStack",
+   "address": "0xa28c3f0",
+   "use": "call",
+   "matches": [
+    "0xa28c3f0"
+   ],
+   "bytes": 32,
+   "wildcards": 16,
+   "ok": true
+  },
+  {
+   "name": "MatrixPush",
+   "address": "0x119a46d8",
+   "use": "call",
+   "matches": [
+    "0x119a46d8"
+   ],
+   "bytes": 24,
+   "wildcards": 9,
+   "ok": true
+  },
+  {
+   "name": "MatrixPop",
+   "address": "0x119a4d94",
+   "use": "call",
+   "matches": [
+    "0x119a4d94"
+   ],
+   "bytes": 176,
+   "wildcards": 76,
+   "ok": true
+  },
+  {
+   "name": "Collision",
+   "address": "0x103a6140",
+   "use": "call",
+   "matches": [
+    "0x103a6140"
+   ],
+   "bytes": 24,
+   "wildcards": 2,
+   "ok": true
+  },
+  {
+   "name": "SystemText",
+   "address": "0xcd9a950",
+   "use": "call",
+   "matches": [
+    "0xcd9a950"
+   ],
+   "bytes": 144,
+   "wildcards": 79,
+   "ok": true
+  },
+  {
+   "name": "StatusSet",
+   "address": "0x1171a3c8",
+   "use": "call",
+   "matches": [
+    "0x1171a3c8"
+   ],
+   "bytes": 40,
+   "wildcards": 16,
+   "ok": true
+  },
+  {
+   "name": "TextEnd",
+   "address": "0x9a66428",
+   "use": "call",
+   "matches": [
+    "0x9a66428"
+   ],
+   "bytes": 136,
+   "wildcards": 78,
+   "ok": true
+  },
+  {
+   "name": "DamageMake",
+   "address": "0xf35d428",
+   "use": "call",
+   "matches": [
+    "0xf35d428"
+   ],
+   "bytes": 40,
+   "wildcards": 21,
+   "ok": true
+  },
+  {
+   "name": "FrameAlpha",
+   "address": "0x924cbc4",
+   "use": "call",
+   "matches": [
+    "0x924cbc4"
+   ],
+   "bytes": 24,
+   "wildcards": 4,
+   "ok": true
+  },
+  {
+   "name": "CameraEntity",
+   "address": "0x8f7bf98",
+   "use": "call",
+   "matches": [
+    "0x8f7bf98"
+   ],
+   "bytes": 184,
+   "wildcards": 96,
+   "ok": true
+  },
+  {
+   "name": "UseItem",
+   "address": "0xf9c5bac",
+   "use": "hook",
+   "matches": [
+    "0xf9c5bac"
+   ],
+   "bytes": 48,
+   "wildcards": 19,
+   "ok": true
+  },
+  {
+   "name": "UseItemOn",
+   "address": "0xf9c4d1c",
+   "use": "hook",
+   "matches": [
+    "0xf9c4d1c"
+   ],
+   "bytes": 40,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "HeldItem",
+   "address": "0xf59ebb8",
+   "use": "call",
+   "matches": [
+    "0xf59ebb8"
+   ],
+   "bytes": 24,
+   "wildcards": 8,
+   "ok": true
+  },
+  {
+   "name": "TagFind",
+   "address": "0x11b54da0",
+   "use": "call",
+   "matches": [
+    "0x11b54da0"
+   ],
+   "bytes": 208,
+   "wildcards": 95,
+   "ok": true
+  },
+  {
+   "name": "TagText",
+   "address": "0x11b54b18",
+   "use": "call",
+   "matches": [
+    "0x11b54b18"
+   ],
+   "bytes": 76,
+   "wildcards": 36,
+   "ok": true
+  },
+  {
+   "name": "ItemName",
+   "address": "0xfffcc14",
+   "use": "call",
+   "matches": [
+    "0xfffcc14"
+   ],
+   "bytes": 52,
+   "wildcards": 26,
+   "ok": true
+  },
+  {
+   "name": "ItemCopy",
+   "address": "0x1000aae4",
+   "use": "call",
+   "matches": [
+    "0x1000aae4"
+   ],
+   "bytes": 48,
+   "wildcards": 20,
+   "ok": true
+  },
+  {
+   "name": "ItemEnd",
+   "address": "0x100185d4",
+   "use": "call",
+   "matches": [
+    "0x100185d4"
+   ],
+   "bytes": 68,
+   "wildcards": 38,
+   "ok": true
+  }
+ ]
+}

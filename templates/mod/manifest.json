@@ -1,0 +1,11 @@
+{
+  "type": "preload-native",
+  "name": "@NAME@",
+  "author": "@AUTHOR@",
+  "version": "1.0.0",
+  "entry": "lib@NAME@.so",
+  "minecraft_versions": [
+    "1.26.*",
+    "1.26.7*"
+  ]
+}
